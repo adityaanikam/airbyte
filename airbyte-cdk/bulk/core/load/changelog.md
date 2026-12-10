@@ -7,6 +7,10 @@ The Load CDK provides functionality for destination connectors including stream-
 <details>
   <summary>Expand to review</summary>
 
+### 1.2.3 — 2026-12-09
+
+Re-pin `bulk-cdk-core-base` 1.0.8 → 1.0.9 in `core-load` and `legacy-task-loader`, so destinations use the same base version as extract 1.3.0. Base 1.0.9 only adds `JdbcUrlParams` ([#94327](https://github.com/airbytehq/airbyte/pull/94327)), which no destination uses; no behaviour change.
+
 ### 1.2.2 — 2026-12-03
 
 [#94168](https://github.com/airbytehq/airbyte/pull/94168) — No-op release to verify that the Bulk CDK publish workflow publishes on merge; no code change.
