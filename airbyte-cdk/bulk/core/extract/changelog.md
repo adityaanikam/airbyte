@@ -7,6 +7,10 @@ The Extract CDK provides functionality for source connectors including schema di
 <details>
   <summary>Expand to review</summary>
 
+### 1.3.0 — 2026-12-09
+
+[#94356](https://github.com/airbytehq/airbyte/pull/94356) — `JdbcSourceConfiguration` builds `jdbcProperties` itself from the new members `connectorJdbcProperties`, `jdbcUrlParams`, `allowedJdbcUrlParams` and `featureFlags`, using `JdbcUrlParams.parse` from base 1.0.9. A user pair replaces a connector property of the same name; on Airbyte Cloud, a name outside `allowedJdbcUrlParams` is refused. Implementations must replace their `jdbcProperties` override with the new members. Depends on base 1.0.9.
+
 ### 1.2.6 — 2026-12-03
 
 [#94168](https://github.com/airbytehq/airbyte/pull/94168) — No-op release to verify that the Bulk CDK publish workflow publishes on merge; no code change.
